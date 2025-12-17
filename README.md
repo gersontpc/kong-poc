@@ -190,7 +190,6 @@ apiVersion: v1
 kind: Namespace
 metadata:
   name: rota-blue
----
 ```
 
 Execute o comando para aplicar o manifesto:
