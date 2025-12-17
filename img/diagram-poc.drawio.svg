@@ -1,0 +1,799 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: transparent; background-color: transparent; color-scheme: light dark;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="787px" height="879px" viewBox="-0.5 -0.5 787 879" content="&lt;mxfile&gt;&lt;diagram name=&quot;Page-1&quot; id=&quot;L9t4B1SaM8LitX8sWirC&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs>
+        <style>
+            @keyframes ge-flow-animation-AGK6dCpRi_-RddmgXnXg {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+        </style>
+    </defs>
+    <g>
+        <g>
+            <rect x="0" y="81" width="786" height="797" fill="#ffffff" stroke="#000000" stroke-dasharray="8 8" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="36" y="161" width="350" height="698" fill="#ffffff" stroke="#000000" stroke-dasharray="8 8" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 348px; height: 1px; padding-top: 168px; margin-left: 37px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Kong
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="211" y="180" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Kong
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="100.5" y="442" width="221" height="95" fill="#ffffff" stroke="#000000" stroke-dasharray="8 8" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 219px; height: 1px; padding-top: 449px; margin-left: 102px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Sidecars
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="211" y="461" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Sidecars
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="399" y="372" width="351" height="486" fill="#ffffff" stroke="#000000" stroke-dasharray="8 8" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 349px; height: 1px; padding-top: 379px; margin-left: 400px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Application
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="575" y="391" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Application
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="399" y="161" width="350" height="198" fill="#ffffff" stroke="#000000" stroke-dasharray="8 8" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 348px; height: 1px; padding-top: 168px; margin-left: 400px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Gateway API
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="574" y="180" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Gateway API
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="506.5" y="207.5" width="120" height="45" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 230px; margin-left: 508px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    GatewayClass
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="567" y="234" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        GatewayClass
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 596.5 333 L 596.5 346 L 672 346 L 672 412.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 672 417.88 L 668.5 410.88 L 672 412.63 L 675.5 410.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 536.5 333 L 536.5 347 L 478 347 L 478 412.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 478 417.88 L 474.5 410.88 L 478 412.63 L 481.5 410.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 566.5 288 L 566.5 268 L 566.5 272.5 L 566.5 258.87" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 566.5 253.62 L 570 260.62 L 566.5 258.87 L 563 260.62 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="506.5" y="288" width="120" height="45" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 311px; margin-left: 508px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Gateway
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="567" y="314" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Gateway
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 431.82 167.03 C 431.38 167.05 430.94 167.16 430.56 167.36 L 413.37 175.55 C 412.47 175.99 411.81 176.81 411.59 177.77 L 407.34 196.22 C 407.15 197.07 407.31 197.98 407.78 198.72 C 407.86 198.8 407.92 198.88 407.97 198.99 L 419.87 213.77 C 420.5 214.53 421.46 215 422.45 215 L 441.53 215 C 442.51 215 443.47 214.53 444.1 213.77 L 456 198.96 C 456.6 198.2 456.85 197.18 456.63 196.22 L 452.38 177.77 C 452.16 176.81 451.5 175.99 450.6 175.55 L 433.41 167.36 C 432.92 167.11 432.37 167 431.82 167.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 431.83 168.47 C 431.42 168.49 431.01 168.59 430.65 168.77 L 414.49 176.48 C 413.64 176.89 413.02 177.66 412.82 178.57 L 408.82 195.91 C 408.64 196.71 408.8 197.56 409.23 198.25 C 409.31 198.33 409.36 198.41 409.41 198.51 L 420.6 212.4 C 421.19 213.12 422.09 213.56 423.02 213.56 L 440.95 213.56 C 441.88 213.56 442.78 213.12 443.38 212.4 L 454.56 198.49 C 455.13 197.76 455.36 196.81 455.15 195.91 L 451.16 178.57 C 450.95 177.66 450.33 176.89 449.48 176.48 L 433.33 168.77 C 432.86 168.54 432.35 168.44 431.83 168.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 441.82 186.47 L 440.34 186.47 L 440.34 182.52 C 440.34 181.44 439.45 180.55 438.36 180.55 L 434.41 180.55 L 434.41 179.07 C 434.41 177.71 433.31 176.6 431.94 176.6 C 430.58 176.6 429.48 177.71 429.48 179.07 L 429.48 180.55 L 425.53 180.55 C 424.44 180.55 423.56 181.44 423.56 182.53 L 423.56 186.28 L 425.03 186.28 C 426.5 186.28 427.69 187.47 427.7 188.94 C 427.7 190.41 426.5 191.6 425.03 191.61 L 423.55 191.61 L 423.55 195.36 C 423.55 196.45 424.44 197.34 425.53 197.34 L 429.28 197.34 L 429.28 195.85 C 429.28 194.38 430.47 193.19 431.94 193.19 C 433.42 193.19 434.61 194.38 434.61 195.85 L 434.61 197.34 L 438.36 197.34 C 439.45 197.34 440.34 196.45 440.34 195.36 L 440.34 191.41 L 441.82 191.41 C 443.18 191.41 444.29 190.31 444.29 188.94 C 444.29 187.58 443.18 186.47 441.82 186.47 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <g fill="#ffffff" font-family="&quot;Arial&quot;, &quot;Helvetica&quot;" text-anchor="middle" font-size="9.600000000000001px" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                <text x="431.5" y="206.3">
+                    crd
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="430.75" y="419" width="94.5" height="36" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 93px; height: 1px; padding-top: 437px; margin-left: 432px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    HTTPRoute
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="478" y="441" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        HTTPRoute
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="413" y="455" width="130" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 128px; height: 1px; padding-top: 470px; margin-left: 414px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    rota-green.localhost
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="478" y="474" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        rota-green.localhost
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="623.25" y="419" width="94.5" height="36" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 93px; height: 1px; padding-top: 437px; margin-left: 624px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    HTTPRoute
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="671" y="441" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        HTTPRoute
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="605.5" y="455" width="130" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 128px; height: 1px; padding-top: 470px; margin-left: 607px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    rota-blue.localhost
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="671" y="474" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        rota-blue.localhost
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="609.5" y="480" width="122" height="360" fill="#dae8fc" stroke="#6c8ebf" pointer-events="all" style="fill: light-dark(rgb(218, 232, 252), rgb(29, 41, 59)); stroke: light-dark(rgb(108, 142, 191), rgb(92, 121, 163));"/>
+        </g>
+        <g>
+            <rect x="609.5" y="480" width="122" height="360" fill="none" stroke="#000000" stroke-dasharray="8 8" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 120px; height: 1px; padding-top: 487px; margin-left: 611px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    namespace
+                                    <br/>
+                                    rota-blue
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="671" y="499" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        namespace...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 670.32 636.03 C 669.88 636.05 669.44 636.16 669.06 636.36 L 651.87 644.55 C 650.97 644.99 650.31 645.81 650.09 646.77 L 645.84 665.22 C 645.65 666.07 645.81 666.98 646.28 667.72 C 646.36 667.8 646.42 667.88 646.47 667.99 L 658.37 682.77 C 659 683.53 659.96 684 660.95 684 L 680.03 684 C 681.01 684 681.97 683.53 682.6 682.77 L 694.5 667.96 C 695.1 667.2 695.35 666.18 695.13 665.22 L 690.88 646.77 C 690.66 645.81 690 644.99 689.1 644.55 L 671.91 636.36 C 671.42 636.11 670.87 636 670.32 636.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 670.33 637.47 C 669.92 637.49 669.51 637.59 669.15 637.77 L 652.99 645.48 C 652.14 645.89 651.52 646.66 651.32 647.57 L 647.32 664.91 C 647.14 665.71 647.3 666.56 647.73 667.25 C 647.81 667.33 647.86 667.41 647.91 667.51 L 659.1 681.4 C 659.69 682.12 660.59 682.56 661.52 682.56 L 679.45 682.56 C 680.38 682.56 681.28 682.12 681.88 681.4 L 693.06 667.49 C 693.63 666.76 693.86 665.81 693.65 664.91 L 689.66 647.57 C 689.45 646.66 688.83 645.89 687.98 645.48 L 671.83 637.77 C 671.36 637.54 670.85 637.44 670.33 637.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 670.2 648.66 L 669.57 648.68 C 662.75 649.08 657.54 654.91 657.9 661.73 C 658.26 668.55 664.06 673.8 670.89 673.48 L 670.65 668.56 C 666.53 668.76 663.03 665.59 662.81 661.47 C 662.59 657.35 665.74 653.83 669.86 653.59 C 673.87 653.35 677.34 656.32 677.75 660.28 L 673.43 660.28 L 677.33 669.83 L 686.34 660.28 L 682.46 660.28 L 682.69 660.27 C 682.26 653.67 676.75 648.6 670.2 648.66 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 691px; margin-left: 671px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    deploy
+                                    <div>
+                                        rota-blue
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="671" y="703" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        deploy...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 670.32 741.03 C 669.88 741.05 669.44 741.16 669.06 741.36 L 651.87 749.55 C 650.97 749.99 650.31 750.81 650.09 751.77 L 645.84 770.22 C 645.65 771.07 645.81 771.98 646.28 772.72 C 646.36 772.8 646.42 772.88 646.47 772.99 L 658.37 787.77 C 659 788.53 659.96 789 660.95 789 L 680.03 789 C 681.01 789 681.97 788.53 682.6 787.77 L 694.5 772.96 C 695.1 772.2 695.35 771.18 695.13 770.22 L 690.88 751.77 C 690.66 750.81 690 749.99 689.1 749.55 L 671.91 741.36 C 671.42 741.11 670.87 741 670.32 741.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 670.33 742.47 C 669.92 742.49 669.51 742.59 669.15 742.77 L 652.99 750.48 C 652.14 750.89 651.52 751.66 651.32 752.57 L 647.32 769.91 C 647.14 770.71 647.3 771.56 647.73 772.25 C 647.81 772.33 647.86 772.41 647.91 772.51 L 659.1 786.4 C 659.69 787.12 660.59 787.56 661.52 787.56 L 679.45 787.56 C 680.38 787.56 681.28 787.12 681.88 786.4 L 693.06 772.49 C 693.63 771.76 693.86 770.81 693.65 769.91 L 689.66 752.57 C 689.45 751.66 688.83 750.89 687.98 750.48 L 671.83 742.77 C 671.36 742.54 670.85 742.44 670.33 742.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 684.9 756.51 L 684.9 771.83 L 671.49 779.26 L 671.42 760.52 Z M 656.1 756.51 L 656.1 771.83 L 669.52 779.26 L 669.59 760.52 Z M 656.1 754.91 L 670.5 750.74 L 684.9 754.91 L 670.5 759.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 796px; margin-left: 671px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    app
+                                    <br/>
+                                    rota-blue
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="671" y="808" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        app...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 670.32 532.03 C 669.88 532.05 669.44 532.16 669.06 532.36 L 651.87 540.55 C 650.97 540.99 650.31 541.81 650.09 542.77 L 645.84 561.22 C 645.65 562.07 645.81 562.98 646.28 563.72 C 646.36 563.8 646.42 563.88 646.47 563.99 L 658.37 578.77 C 659 579.53 659.96 580 660.95 580 L 680.03 580 C 681.01 580 681.97 579.53 682.6 578.77 L 694.5 563.96 C 695.1 563.2 695.35 562.18 695.13 561.22 L 690.88 542.77 C 690.66 541.81 690 540.99 689.1 540.55 L 671.91 532.36 C 671.42 532.11 670.87 532 670.32 532.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 670.33 533.47 C 669.92 533.49 669.51 533.59 669.15 533.77 L 652.99 541.48 C 652.14 541.89 651.52 542.66 651.32 543.57 L 647.32 560.91 C 647.14 561.71 647.3 562.56 647.73 563.25 C 647.81 563.33 647.86 563.41 647.91 563.51 L 659.1 577.4 C 659.69 578.12 660.59 578.56 661.52 578.56 L 679.45 578.56 C 680.38 578.56 681.28 578.12 681.88 577.4 L 693.06 563.49 C 693.63 562.76 693.86 561.81 693.65 560.91 L 689.66 543.57 C 689.45 542.66 688.83 541.89 687.98 541.48 L 671.83 533.77 C 671.36 533.54 670.85 533.44 670.33 533.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 664.38 545.25 L 664.38 550.68 L 669.8 550.68 L 669.8 550.68 L 669.78 550.68 L 669.78 555.3 L 659.97 555.3 C 659.58 555.3 659.27 555.61 659.27 556 L 659.27 561.32 L 660.67 561.32 L 660.67 556.7 L 669.82 556.7 L 669.82 561.32 L 671.22 561.32 L 671.22 556.7 L 680.33 556.7 L 680.33 561.32 L 681.73 561.32 L 681.73 556 C 681.73 555.81 681.66 555.63 681.53 555.5 C 681.39 555.37 681.22 555.3 681.03 555.3 L 671.2 555.3 L 671.2 550.68 L 676.62 550.68 L 676.62 545.25 Z M 656.1 561.32 L 656.1 566.75 L 663.82 566.75 L 663.82 561.32 Z M 666.64 561.32 L 666.64 566.75 L 674.36 566.75 L 674.36 561.32 Z M 677.18 561.32 L 677.18 566.75 L 684.9 566.75 L 684.9 561.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 587px; margin-left: 671px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    service
+                                    <br/>
+                                    rota-blue
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="671" y="599" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        service...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 695.5 563 L 715.5 563 L 715.5 771.2 L 701.62 771.23" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 696.37 771.24 L 703.36 767.72 L 701.62 771.23 L 703.37 774.72 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="417" y="480" width="122" height="360" fill="#d5e8d4" stroke="#82b366" pointer-events="all" style="fill: light-dark(rgb(213, 232, 212), rgb(31, 47, 30)); stroke: light-dark(rgb(130, 179, 102), rgb(68, 110, 44));"/>
+        </g>
+        <g>
+            <rect x="417" y="480" width="122" height="360" fill="none" stroke="#000000" stroke-dasharray="8 8" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 120px; height: 1px; padding-top: 487px; margin-left: 418px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    namespace
+                                    <br/>
+                                    rota-green
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="478" y="499" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        namespace...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 477.82 741.03 C 477.38 741.05 476.94 741.16 476.56 741.36 L 459.37 749.55 C 458.47 749.99 457.81 750.81 457.59 751.77 L 453.34 770.22 C 453.15 771.07 453.31 771.98 453.78 772.72 C 453.86 772.8 453.92 772.88 453.97 772.99 L 465.87 787.77 C 466.5 788.53 467.46 789 468.45 789 L 487.53 789 C 488.51 789 489.47 788.53 490.1 787.77 L 502 772.96 C 502.6 772.2 502.85 771.18 502.63 770.22 L 498.38 751.77 C 498.16 750.81 497.5 749.99 496.6 749.55 L 479.41 741.36 C 478.92 741.11 478.37 741 477.82 741.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 477.83 742.47 C 477.42 742.49 477.01 742.59 476.65 742.77 L 460.49 750.48 C 459.64 750.89 459.02 751.66 458.82 752.57 L 454.82 769.91 C 454.64 770.71 454.8 771.56 455.23 772.25 C 455.31 772.33 455.36 772.41 455.41 772.51 L 466.6 786.4 C 467.19 787.12 468.09 787.56 469.02 787.56 L 486.95 787.56 C 487.88 787.56 488.78 787.12 489.38 786.4 L 500.56 772.49 C 501.13 771.76 501.36 770.81 501.15 769.91 L 497.16 752.57 C 496.95 751.66 496.33 750.89 495.48 750.48 L 479.33 742.77 C 478.86 742.54 478.35 742.44 477.83 742.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 492.4 756.51 L 492.4 771.83 L 478.99 779.26 L 478.92 760.52 Z M 463.6 756.51 L 463.6 771.83 L 477.02 779.26 L 477.09 760.52 Z M 463.6 754.91 L 478 750.74 L 492.4 754.91 L 478 759.09 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 796px; margin-left: 478px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    app
+                                    <br/>
+                                    rota-green
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="478" y="808" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        app...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 477.82 535.03 C 477.38 535.05 476.94 535.16 476.56 535.36 L 459.37 543.55 C 458.47 543.99 457.81 544.81 457.59 545.77 L 453.34 564.22 C 453.15 565.07 453.31 565.98 453.78 566.72 C 453.86 566.8 453.92 566.88 453.97 566.99 L 465.87 581.77 C 466.5 582.53 467.46 583 468.45 583 L 487.53 583 C 488.51 583 489.47 582.53 490.1 581.77 L 502 566.96 C 502.6 566.2 502.85 565.18 502.63 564.22 L 498.38 545.77 C 498.16 544.81 497.5 543.99 496.6 543.55 L 479.41 535.36 C 478.92 535.11 478.37 535 477.82 535.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 477.83 536.47 C 477.42 536.49 477.01 536.59 476.65 536.77 L 460.49 544.48 C 459.64 544.89 459.02 545.66 458.82 546.57 L 454.82 563.91 C 454.64 564.71 454.8 565.56 455.23 566.25 C 455.31 566.33 455.36 566.41 455.41 566.51 L 466.6 580.4 C 467.19 581.12 468.09 581.56 469.02 581.56 L 486.95 581.56 C 487.88 581.56 488.78 581.12 489.38 580.4 L 500.56 566.49 C 501.13 565.76 501.36 564.81 501.15 563.91 L 497.16 546.57 C 496.95 545.66 496.33 544.89 495.48 544.48 L 479.33 536.77 C 478.86 536.54 478.35 536.44 477.83 536.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 471.88 548.25 L 471.88 553.68 L 477.3 553.68 L 477.3 553.68 L 477.28 553.68 L 477.28 558.3 L 467.47 558.3 C 467.08 558.3 466.77 558.61 466.77 559 L 466.77 564.32 L 468.17 564.32 L 468.17 559.7 L 477.32 559.7 L 477.32 564.32 L 478.72 564.32 L 478.72 559.7 L 487.83 559.7 L 487.83 564.32 L 489.23 564.32 L 489.23 559 C 489.23 558.81 489.16 558.63 489.03 558.5 C 488.89 558.37 488.72 558.3 488.53 558.3 L 478.7 558.3 L 478.7 553.68 L 484.12 553.68 L 484.12 548.25 Z M 463.6 564.32 L 463.6 569.75 L 471.32 569.75 L 471.32 564.32 Z M 474.14 564.32 L 474.14 569.75 L 481.86 569.75 L 481.86 564.32 Z M 484.68 564.32 L 484.68 569.75 L 492.4 569.75 L 492.4 564.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 590px; margin-left: 478px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    service
+                                    <br/>
+                                    rota-green
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="478" y="602" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        service...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 477.82 636.03 C 477.38 636.05 476.94 636.16 476.56 636.36 L 459.37 644.55 C 458.47 644.99 457.81 645.81 457.59 646.77 L 453.34 665.22 C 453.15 666.07 453.31 666.98 453.78 667.72 C 453.86 667.8 453.92 667.88 453.97 667.99 L 465.87 682.77 C 466.5 683.53 467.46 684 468.45 684 L 487.53 684 C 488.51 684 489.47 683.53 490.1 682.77 L 502 667.96 C 502.6 667.2 502.85 666.18 502.63 665.22 L 498.38 646.77 C 498.16 645.81 497.5 644.99 496.6 644.55 L 479.41 636.36 C 478.92 636.11 478.37 636 477.82 636.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 477.83 637.47 C 477.42 637.49 477.01 637.59 476.65 637.77 L 460.49 645.48 C 459.64 645.89 459.02 646.66 458.82 647.57 L 454.82 664.91 C 454.64 665.71 454.8 666.56 455.23 667.25 C 455.31 667.33 455.36 667.41 455.41 667.51 L 466.6 681.4 C 467.19 682.12 468.09 682.56 469.02 682.56 L 486.95 682.56 C 487.88 682.56 488.78 682.12 489.38 681.4 L 500.56 667.49 C 501.13 666.76 501.36 665.81 501.15 664.91 L 497.16 647.57 C 496.95 646.66 496.33 645.89 495.48 645.48 L 479.33 637.77 C 478.86 637.54 478.35 637.44 477.83 637.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 477.7 648.66 L 477.07 648.68 C 470.25 649.08 465.04 654.91 465.4 661.73 C 465.76 668.55 471.56 673.8 478.39 673.48 L 478.15 668.56 C 474.03 668.76 470.53 665.59 470.31 661.47 C 470.09 657.35 473.24 653.83 477.36 653.59 C 481.37 653.35 484.84 656.32 485.25 660.28 L 480.93 660.28 L 484.83 669.83 L 493.84 660.28 L 489.96 660.28 L 490.19 660.27 C 489.76 653.67 484.25 648.6 477.7 648.66 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 691px; margin-left: 478px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    deploy
+                                    <div>
+                                        rota-green
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="478" y="703" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        deploy...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 453 569 L 433 569 L 433 771.2 L 446.88 771.23" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 452.13 771.24 L 445.13 774.72 L 446.88 771.23 L 445.14 767.72 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <image x="39.5" y="163.5" width="45.75" height="39.9" xlink:href="data:image/png;base64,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" preserveAspectRatio="none"/>
+        </g>
+        <g>
+            <path d="M 210.82 362.53 C 210.38 362.55 209.94 362.66 209.56 362.86 L 192.37 371.05 C 191.47 371.49 190.81 372.31 190.59 373.27 L 186.34 391.72 C 186.15 392.57 186.31 393.48 186.78 394.22 C 186.86 394.3 186.92 394.38 186.97 394.49 L 198.87 409.27 C 199.5 410.03 200.46 410.5 201.45 410.5 L 220.53 410.5 C 221.51 410.5 222.47 410.03 223.1 409.27 L 235 394.46 C 235.6 393.7 235.85 392.68 235.63 391.72 L 231.38 373.27 C 231.16 372.31 230.5 371.49 229.6 371.05 L 212.41 362.86 C 211.92 362.61 211.37 362.5 210.82 362.53 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 210.83 363.97 C 210.42 363.99 210.01 364.09 209.65 364.27 L 193.49 371.98 C 192.64 372.39 192.02 373.16 191.82 374.07 L 187.82 391.41 C 187.64 392.21 187.8 393.06 188.23 393.75 C 188.31 393.83 188.36 393.91 188.41 394.01 L 199.6 407.9 C 200.19 408.62 201.09 409.06 202.02 409.06 L 219.95 409.06 C 220.88 409.06 221.78 408.62 222.38 407.9 L 233.56 393.99 C 234.13 393.26 234.36 392.31 234.15 391.41 L 230.16 374.07 C 229.95 373.16 229.33 372.39 228.48 371.98 L 212.33 364.27 C 211.86 364.04 211.35 363.94 210.83 363.97 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 225.4 378.01 L 225.4 393.33 L 211.99 400.76 L 211.92 382.02 Z M 196.6 378.01 L 196.6 393.33 L 210.02 400.76 L 210.09 382.02 Z M 196.6 376.41 L 211 372.24 L 225.4 376.41 L 211 380.59 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 418px; margin-left: 211px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    Kong
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="211" y="430" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Kong
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 148.5 465 L 148.5 342 L 329 342 L 329 310.5 L 500.13 310.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 505.38 310.5 L 498.38 314 L 500.13 310.5 L 498.38 307 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 118.5 500 L 118.5 465 L 178.5 465.03 L 178.38 500 Z" fill="#1ba1e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(27, 161, 226), rgb(25, 140, 196));"/>
+            <path d="M 118.5 500 L 118.5 497.07 L 178.38 497.07 L 178.38 500 Z" fill-opacity="0.3" fill="#000000" stroke="none" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+            <path d="M 173.02 495.17 L 173.02 466.91 L 175.85 466.91 L 175.85 495.17 Z M 167.82 495.17 L 167.82 466.91 L 170.65 466.91 L 170.65 495.17 Z M 162.62 495.17 L 162.62 466.91 L 165.45 466.91 L 165.45 495.17 Z M 157.43 495.17 L 157.43 466.91 L 160.26 466.91 L 160.26 495.17 Z M 152.23 495.17 L 152.23 466.91 L 155.06 466.91 L 155.06 495.17 Z M 147.03 495.17 L 147.03 466.91 L 149.86 466.91 L 149.86 495.17 Z M 141.83 495.17 L 141.83 466.91 L 144.67 466.91 L 144.67 495.17 Z M 136.64 495.17 L 136.64 466.91 L 139.47 466.91 L 139.47 495.17 Z M 131.44 495.17 L 131.44 466.91 L 134.26 466.91 L 134.26 495.17 Z M 126.24 495.17 L 126.24 466.91 L 129.06 466.91 L 129.06 495.17 Z M 121.05 495.17 L 121.05 466.91 L 123.86 466.91 L 123.86 495.17 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <rect x="118.5" y="465" width="0" height="0" fill="none" stroke="#006eaf" pointer-events="all" style="stroke: light-dark(rgb(0, 110, 175), rgb(81, 175, 231));"/>
+            <path d="M 175.85 495.17 L 173.75 495.17 L 173.75 467.68 L 175.85 467.68 Z M 170.65 495.17 L 168.56 495.17 L 168.56 467.68 L 170.65 467.68 Z M 165.45 495.17 L 163.36 495.17 L 163.36 467.68 L 165.45 467.68 Z M 160.26 495.17 L 158.16 495.17 L 158.16 467.68 L 160.26 467.68 Z M 155.06 495.17 L 152.97 495.17 L 152.97 467.68 L 155.06 467.68 Z M 149.86 495.17 L 147.77 495.17 L 147.77 467.68 L 149.86 467.68 Z M 144.67 495.17 L 142.57 495.17 L 142.57 467.68 L 144.67 467.68 Z M 139.47 495.17 L 137.38 495.17 L 137.38 467.68 L 139.47 467.68 Z M 134.26 495.17 L 132.18 495.17 L 132.18 467.68 L 134.26 467.68 Z M 129.06 495.17 L 126.98 495.17 L 126.98 467.68 L 129.06 467.68 Z M 123.86 495.17 L 121.78 495.17 L 121.78 467.68 L 123.86 467.68 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 507px; margin-left: 149px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#ffffff, #121212); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                        kong-proxy
+                                    </font>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="149" y="519" fill="#ffffff" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        kong-proxy
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 218.5 500 L 218.5 465 L 278.5 465.03 L 278.38 500 Z" fill="#1ba1e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(27, 161, 226), rgb(25, 140, 196));"/>
+            <path d="M 218.5 500 L 218.5 497.07 L 278.38 497.07 L 278.38 500 Z" fill-opacity="0.3" fill="#000000" stroke="none" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));"/>
+            <path d="M 273.02 495.17 L 273.02 466.91 L 275.85 466.91 L 275.85 495.17 Z M 267.82 495.17 L 267.82 466.91 L 270.65 466.91 L 270.65 495.17 Z M 262.62 495.17 L 262.62 466.91 L 265.45 466.91 L 265.45 495.17 Z M 257.43 495.17 L 257.43 466.91 L 260.26 466.91 L 260.26 495.17 Z M 252.23 495.17 L 252.23 466.91 L 255.06 466.91 L 255.06 495.17 Z M 247.03 495.17 L 247.03 466.91 L 249.86 466.91 L 249.86 495.17 Z M 241.83 495.17 L 241.83 466.91 L 244.67 466.91 L 244.67 495.17 Z M 236.64 495.17 L 236.64 466.91 L 239.47 466.91 L 239.47 495.17 Z M 231.44 495.17 L 231.44 466.91 L 234.26 466.91 L 234.26 495.17 Z M 226.24 495.17 L 226.24 466.91 L 229.06 466.91 L 229.06 495.17 Z M 221.05 495.17 L 221.05 466.91 L 223.86 466.91 L 223.86 495.17 Z" fill-opacity="0.3" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <rect x="218.5" y="465" width="0" height="0" fill="none" stroke="#006eaf" pointer-events="all" style="stroke: light-dark(rgb(0, 110, 175), rgb(81, 175, 231));"/>
+            <path d="M 275.85 495.17 L 273.75 495.17 L 273.75 467.68 L 275.85 467.68 Z M 270.65 495.17 L 268.56 495.17 L 268.56 467.68 L 270.65 467.68 Z M 265.45 495.17 L 263.36 495.17 L 263.36 467.68 L 265.45 467.68 Z M 260.26 495.17 L 258.16 495.17 L 258.16 467.68 L 260.26 467.68 Z M 255.06 495.17 L 252.97 495.17 L 252.97 467.68 L 255.06 467.68 Z M 249.86 495.17 L 247.77 495.17 L 247.77 467.68 L 249.86 467.68 Z M 244.67 495.17 L 242.57 495.17 L 242.57 467.68 L 244.67 467.68 Z M 239.47 495.17 L 237.38 495.17 L 237.38 467.68 L 239.47 467.68 Z M 234.26 495.17 L 232.18 495.17 L 232.18 467.68 L 234.26 467.68 Z M 229.06 495.17 L 226.98 495.17 L 226.98 467.68 L 229.06 467.68 Z M 223.86 495.17 L 221.78 495.17 L 221.78 467.68 L 223.86 467.68 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 507px; margin-left: 249px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#ffffff, #121212); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    <font style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));">
+                                        kong-ingress-controller
+                                    </font>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="249" y="519" fill="#ffffff" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        kong-ingre...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 129.82 662.03 C 129.38 662.05 128.94 662.16 128.56 662.36 L 111.37 670.55 C 110.47 670.99 109.81 671.81 109.59 672.77 L 105.34 691.22 C 105.15 692.07 105.31 692.98 105.78 693.72 C 105.86 693.8 105.92 693.88 105.97 693.99 L 117.87 708.77 C 118.5 709.53 119.46 710 120.45 710 L 139.53 710 C 140.51 710 141.47 709.53 142.1 708.77 L 154 693.96 C 154.6 693.2 154.85 692.18 154.63 691.22 L 150.38 672.77 C 150.16 671.81 149.5 670.99 148.6 670.55 L 131.41 662.36 C 130.92 662.11 130.37 662 129.82 662.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 129.83 663.47 C 129.42 663.49 129.01 663.59 128.65 663.77 L 112.49 671.48 C 111.64 671.89 111.02 672.66 110.82 673.57 L 106.82 690.91 C 106.64 691.71 106.8 692.56 107.23 693.25 C 107.31 693.33 107.36 693.41 107.41 693.51 L 118.6 707.4 C 119.19 708.12 120.09 708.56 121.02 708.56 L 138.95 708.56 C 139.88 708.56 140.78 708.12 141.38 707.4 L 152.56 693.49 C 153.13 692.76 153.36 691.81 153.15 690.91 L 149.16 673.57 C 148.95 672.66 148.33 671.89 147.48 671.48 L 131.33 663.77 C 130.86 663.54 130.35 663.44 129.83 663.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 123.88 675.25 L 123.88 680.68 L 129.3 680.68 L 129.3 680.68 L 129.28 680.68 L 129.28 685.3 L 119.47 685.3 C 119.08 685.3 118.77 685.61 118.77 686 L 118.77 691.32 L 120.17 691.32 L 120.17 686.7 L 129.32 686.7 L 129.32 691.32 L 130.72 691.32 L 130.72 686.7 L 139.83 686.7 L 139.83 691.32 L 141.23 691.32 L 141.23 686 C 141.23 685.81 141.16 685.63 141.03 685.5 C 140.89 685.37 140.72 685.3 140.53 685.3 L 130.7 685.3 L 130.7 680.68 L 136.12 680.68 L 136.12 675.25 Z M 115.6 691.32 L 115.6 696.75 L 123.32 696.75 L 123.32 691.32 Z M 126.14 691.32 L 126.14 696.75 L 133.86 696.75 L 133.86 691.32 Z M 136.68 691.32 L 136.68 696.75 L 144.4 696.75 L 144.4 691.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 717px; margin-left: 130px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    service/kong-kong-metrics
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="130" y="729" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        service/...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 140.82 206.03 C 140.38 206.05 139.94 206.16 139.56 206.36 L 122.37 214.55 C 121.47 214.99 120.81 215.81 120.59 216.77 L 116.34 235.22 C 116.15 236.07 116.31 236.98 116.78 237.72 C 116.86 237.8 116.92 237.88 116.97 237.99 L 128.87 252.77 C 129.5 253.53 130.46 254 131.45 254 L 150.53 254 C 151.51 254 152.47 253.53 153.1 252.77 L 165 237.96 C 165.6 237.2 165.85 236.18 165.63 235.22 L 161.38 216.77 C 161.16 215.81 160.5 214.99 159.6 214.55 L 142.41 206.36 C 141.92 206.11 141.37 206 140.82 206.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 140.83 207.47 C 140.42 207.49 140.01 207.59 139.65 207.77 L 123.49 215.48 C 122.64 215.89 122.02 216.66 121.82 217.57 L 117.82 234.91 C 117.64 235.71 117.8 236.56 118.23 237.25 C 118.31 237.33 118.36 237.41 118.41 237.51 L 129.6 251.4 C 130.19 252.12 131.09 252.56 132.02 252.56 L 149.95 252.56 C 150.88 252.56 151.78 252.12 152.38 251.4 L 163.56 237.49 C 164.13 236.76 164.36 235.81 164.15 234.91 L 160.16 217.57 C 159.95 216.66 159.33 215.89 158.48 215.48 L 142.33 207.77 C 141.86 207.54 141.35 207.44 140.83 207.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 134.88 219.25 L 134.88 224.68 L 140.3 224.68 L 140.3 224.68 L 140.28 224.68 L 140.28 229.3 L 130.47 229.3 C 130.08 229.3 129.77 229.61 129.77 230 L 129.77 235.32 L 131.17 235.32 L 131.17 230.7 L 140.32 230.7 L 140.32 235.32 L 141.72 235.32 L 141.72 230.7 L 150.83 230.7 L 150.83 235.32 L 152.23 235.32 L 152.23 230 C 152.23 229.81 152.16 229.63 152.03 229.5 C 151.89 229.37 151.72 229.3 151.53 229.3 L 141.7 229.3 L 141.7 224.68 L 147.12 224.68 L 147.12 219.25 Z M 126.6 235.32 L 126.6 240.75 L 134.32 240.75 L 134.32 235.32 Z M 137.14 235.32 L 137.14 240.75 L 144.86 240.75 L 144.86 235.32 Z M 147.68 235.32 L 147.68 240.75 L 155.4 240.75 L 155.4 235.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 261px; margin-left: 141px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    service/kong-kong-proxy
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="141" y="273" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        service/...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 210.82 767.03 C 210.38 767.05 209.94 767.16 209.56 767.36 L 192.37 775.55 C 191.47 775.99 190.81 776.81 190.59 777.77 L 186.34 796.22 C 186.15 797.07 186.31 797.98 186.78 798.72 C 186.86 798.8 186.92 798.88 186.97 798.99 L 198.87 813.77 C 199.5 814.53 200.46 815 201.45 815 L 220.53 815 C 221.51 815 222.47 814.53 223.1 813.77 L 235 798.96 C 235.6 798.2 235.85 797.18 235.63 796.22 L 231.38 777.77 C 231.16 776.81 230.5 775.99 229.6 775.55 L 212.41 767.36 C 211.92 767.11 211.37 767 210.82 767.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 210.83 768.47 C 210.42 768.49 210.01 768.59 209.65 768.77 L 193.49 776.48 C 192.64 776.89 192.02 777.66 191.82 778.57 L 187.82 795.91 C 187.64 796.71 187.8 797.56 188.23 798.25 C 188.31 798.33 188.36 798.41 188.41 798.51 L 199.6 812.4 C 200.19 813.12 201.09 813.56 202.02 813.56 L 219.95 813.56 C 220.88 813.56 221.78 813.12 222.38 812.4 L 233.56 798.49 C 234.13 797.76 234.36 796.81 234.15 795.91 L 230.16 778.57 C 229.95 777.66 229.33 776.89 228.48 776.48 L 212.33 768.77 C 211.86 768.54 211.35 768.44 210.83 768.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 204.88 780.25 L 204.88 785.68 L 210.3 785.68 L 210.3 785.68 L 210.28 785.68 L 210.28 790.3 L 200.47 790.3 C 200.08 790.3 199.77 790.61 199.77 791 L 199.77 796.32 L 201.17 796.32 L 201.17 791.7 L 210.32 791.7 L 210.32 796.32 L 211.72 796.32 L 211.72 791.7 L 220.83 791.7 L 220.83 796.32 L 222.23 796.32 L 222.23 791 C 222.23 790.81 222.16 790.63 222.03 790.5 C 221.89 790.37 221.72 790.3 221.53 790.3 L 211.7 790.3 L 211.7 785.68 L 217.12 785.68 L 217.12 780.25 Z M 196.6 796.32 L 196.6 801.75 L 204.32 801.75 L 204.32 796.32 Z M 207.14 796.32 L 207.14 801.75 L 214.86 801.75 L 214.86 796.32 Z M 217.68 796.32 L 217.68 801.75 L 225.4 801.75 L 225.4 796.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 822px; margin-left: 211px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    service/kong-kong-validation-webhook:
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="211" y="834" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        service/...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 292.82 662.03 C 292.38 662.05 291.94 662.16 291.56 662.36 L 274.37 670.55 C 273.47 670.99 272.81 671.81 272.59 672.77 L 268.34 691.22 C 268.15 692.07 268.31 692.98 268.78 693.72 C 268.86 693.8 268.92 693.88 268.97 693.99 L 280.87 708.77 C 281.5 709.53 282.46 710 283.45 710 L 302.53 710 C 303.51 710 304.47 709.53 305.1 708.77 L 317 693.96 C 317.6 693.2 317.85 692.18 317.63 691.22 L 313.38 672.77 C 313.16 671.81 312.5 670.99 311.6 670.55 L 294.41 662.36 C 293.92 662.11 293.37 662 292.82 662.03 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+            <path d="M 292.83 663.47 C 292.42 663.49 292.01 663.59 291.65 663.77 L 275.49 671.48 C 274.64 671.89 274.02 672.66 273.82 673.57 L 269.82 690.91 C 269.64 691.71 269.8 692.56 270.23 693.25 C 270.31 693.33 270.36 693.41 270.41 693.51 L 281.6 707.4 C 282.19 708.12 283.09 708.56 284.02 708.56 L 301.95 708.56 C 302.88 708.56 303.78 708.12 304.38 707.4 L 315.56 693.49 C 316.13 692.76 316.36 691.81 316.15 690.91 L 312.16 673.57 C 311.95 672.66 311.33 671.89 310.48 671.48 L 294.33 663.77 C 293.86 663.54 293.35 663.44 292.83 663.47 Z" fill="#2875e2" stroke="none" pointer-events="all" style="fill: light-dark(rgb(40, 117, 226), rgb(85, 151, 245));"/>
+            <path d="M 286.88 675.25 L 286.88 680.68 L 292.3 680.68 L 292.3 680.68 L 292.28 680.68 L 292.28 685.3 L 282.47 685.3 C 282.08 685.3 281.77 685.61 281.77 686 L 281.77 691.32 L 283.17 691.32 L 283.17 686.7 L 292.32 686.7 L 292.32 691.32 L 293.72 691.32 L 293.72 686.7 L 302.83 686.7 L 302.83 691.32 L 304.23 691.32 L 304.23 686 C 304.23 685.81 304.16 685.63 304.03 685.5 C 303.89 685.37 303.72 685.3 303.53 685.3 L 293.7 685.3 L 293.7 680.68 L 299.12 680.68 L 299.12 675.25 Z M 278.6 691.32 L 278.6 696.75 L 286.32 696.75 L 286.32 691.32 Z M 289.14 691.32 L 289.14 696.75 L 296.86 696.75 L 296.86 691.32 Z M 299.68 691.32 L 299.68 696.75 L 307.4 696.75 L 307.4 691.32 Z" fill="#ffffff" stroke="none" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 717px; margin-left: 293px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    service/kong-kong-manager
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="293" y="729" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        service/...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 412.5 53 L 412.5 117 L 141 117 L 141 199.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 141 204.88 L 137.5 197.88 L 141 199.63 L 144.5 197.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 143px; margin-left: 139px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 11px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); white-space: nowrap; ">
+                                    port: 80
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="139" y="146" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="11px" text-anchor="middle">
+                        port: 80
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="386" y="0" width="53" height="53" fill="none" stroke="none" pointer-events="all"/>
+            <path d="M 390.85 50.59 C 391.45 38.65 400.93 29.12 412.5 29.12 C 416.41 29.12 420.25 30.22 423.59 32.31 C 429.79 36.18 433.76 43.1 434.15 50.59 Z M 400.69 14.31 C 400.69 7.75 405.99 2.41 412.5 2.41 C 419.01 2.41 424.31 7.75 424.31 14.31 C 424.31 20.87 419.01 26.21 412.5 26.21 C 405.99 26.21 400.69 20.87 400.69 14.31 Z M 424.86 30.26 C 422.77 28.96 420.51 28.02 418.16 27.43 C 423.19 25.22 426.72 20.17 426.72 14.31 C 426.72 6.42 420.34 0 412.5 0 C 404.66 0 398.28 6.42 398.28 14.31 C 398.28 20.18 401.82 25.24 406.86 27.44 C 396.29 30.09 388.41 39.99 388.41 51.8 C 388.41 52.46 388.95 53 389.61 53 L 435.39 53 C 436.05 53 436.59 52.46 436.59 51.8 C 436.59 43.03 432.1 34.78 424.86 30.26 Z" fill="#0050ef" stroke="none" pointer-events="all" style="fill: light-dark(rgb(0, 80, 239), rgb(109, 178, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 60px; margin-left: 413px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #ffffff; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#ffffff, #121212); line-height: 1.2; pointer-events: all; white-space: nowrap; ">
+                                    User
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="413" y="72" fill="#ffffff" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        User
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="268" y="83" width="129" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 127px; height: 1px; padding-top: 98px; margin-left: 269px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    rota-green.localhost
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="333" y="102" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        rota-green.localhost
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 166 230 L 223 230 L 223 325 L 130 325 L 130 458.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 130 463.88 L 126.5 456.88 L 130 458.63 L 133.5 456.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="99" y="281" width="84" height="30" fill="#eeeeee" stroke="#36393d" pointer-events="all" style="fill: light-dark(rgb(238, 238, 238), rgb(32, 32, 32)); stroke: light-dark(rgb(54, 57, 61), rgb(186, 189, 192));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 82px; height: 1px; padding-top: 296px; margin-left: 100px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Type: LoadBalancer
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="141" y="300" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Type: LoadBala...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <rect x="194.75" y="545" width="107.5" height="55" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 106px; height: 1px; padding-top: 573px; margin-left: 196px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    configs-rotas
+                                    <br/>
+                                    - GatewayClass
+                                    <div>
+                                        - Gateway
+                                    </div>
+                                    <div>
+                                        - HTTPRoute
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="249" y="576" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        configs-rotas...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <image x="5.5" y="84.5" width="50" height="48" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMTc0Ljc1MiA3MjIuODQ2IDcwMS45NjYiIHdpZHRoPSI3MjIuODQ2IiBoZWlnaHQ9IjcwMS45NjYiPjxwYXRoIGQ9Ik0zNTguODE3IDE3NS4wM2E0OC4zNyA0OC4zNyAwIDAgMC0xOC40MTUgNC42Nkw4OS4xMTggMjk5Ljc1OGMtMTMuMTc1IDYuMjkyLTIyLjc0NCAxOC4xOS0yNiAzMi4zM2wtNjEuOTk0IDI2OS43Yy0yLjg5MiAxMi41NTQtLjU0IDI1LjczNSA2LjUyNCAzNi41NC44NDggMS4zMDggMS43NiAyLjU3MyAyLjczMiAzLjc5MkwxODQuMyA4NTguMzc1YzkuMTIgMTEuMzM1IDIyLjk0NyAxNy45MzYgMzcuNTcgMTcuOTMzbDI3OC45MjMtLjA2NGMxNC42MTYuMDEgMjguNDQzLTYuNTc3IDM3LjU3LTE3LjlsMTczLjg2NS0yMTYuMjg3YzkuMTI1LTExLjM0IDEyLjU0My0yNi4xODcgOS4yODgtNDAuMzMzbC02Mi4xLTI2OS43Yy0zLjI1NS0xNC4xNC0xMi44MjUtMjYuMDQtMjYtMzIuMzNMMzgyLjExNyAxNzkuNjlhNDguMzkgNDguMzkgMCAwIDAtMjMuMy00LjY2eiIgZmlsbD0iIzMyNmNlNSIvPjxwYXRoIGQ9Ik0zNjEuMzA3IDI2Ni44MTNjLTguMzA2LjAwMS0xNS4wNCA3LjQ4My0xNS4wNCAxNi43MTIgMCAuMTQyLjAzLjI3Ny4wMzIuNDE4LS4wMTIgMS4yNTQtLjA3MyAyLjc2NS0uMDMyIDMuODU3LjE5OCA1LjMyMyAxLjM1OCA5LjM5NyAyLjA1NyAxNC4zIDEuMjY1IDEwLjQ5NyAyLjMyNSAxOS4xOTggMS42NyAyNy4yODUtLjYzNiAzLjA1LTIuODgzIDUuODQtNC44ODUgNy43NzdsLS4zNTQgNi4zNjNjLTkuMDI2Ljc0OC0xOC4xMTMgMi4xMTctMjcuMTg4IDQuMTc4LTM5LjA1MyA4Ljg2Ny03Mi42NzggMjguOTg0LTk4LjI3NyA1Ni4xNDUtMS42Ni0xLjEzMy00LjU2Ny0zLjIxOC01LjQzLTMuODU3LTIuNjg1LjM2My01LjQgMS4xOS04LjkzNC0uODY4LTYuNzMtNC41My0xMi44Ni0xMC43ODUtMjAuMjgtMTguMzE4LTMuNC0zLjYwNC01Ljg2LTcuMDM1LTkuODk4LTEwLjUxLS45MTctLjc5LTIuMzE3LTEuODU2LTMuMzQyLTIuNjY3LTMuMTU3LTIuNTE3LTYuODgtMy44My0xMC40NzctMy45NTMtNC42MjQtLjE1OC05LjA3NSAxLjY1LTExLjk4NyA1LjMwMy01LjE3OCA2LjQ5NS0zLjUyIDE2LjQyMiAzLjY5NiAyMi4xNzUuMDczLjA1OC4xNS4xMDQuMjI1LjE2Ljk5Mi44MDQgMi4yMDYgMS44MzQgMy4xMTcgMi41MDcgNC4yODUgMy4xNjQgOC4yIDQuNzg0IDEyLjQ3IDcuMjk1IDguOTk1IDUuNTU1IDE2LjQ1MyAxMC4xNjIgMjIuMzY4IDE1LjcxNSAyLjMgMi40NjIgMi43MTQgNi44IDMuMDIgOC42NzdsNC44MiA0LjMwNmMtMjUuODA2IDM4LjgzNi0zNy43NSA4Ni44MDctMzAuNjkgMTM1LjY4NWwtNi4zIDEuODMyYy0xLjY2IDIuMTQ0LTQuMDA2IDUuNTE3LTYuNDYgNi41MjQtNy43NCAyLjQzOC0xNi40NSAzLjMzMy0yNi45NjQgNC40MzUtNC45MzcuNC05LjE5Ni4xNjYtMTQuNDMgMS4xNTctMS4xNTIuMjE4LTIuNzU3LjYzNi00LjAxNy45MzItLjA0NC4wMS0uMDg1LjAyMi0uMTMuMDMyLS4wNy4wMTYtLjE2LjA1LS4yMjUuMDY0LTguODY1IDIuMTQyLTE0LjU2IDEwLjMtMTIuNzI3IDE4LjMxOHMxMC40OTMgMTIuOTEzIDE5LjQxIDEwLjk5Yy4wNjQtLjAxNS4xNTgtLjAxNy4yMjUtLjAzMi4xLS4wMjMuMTktLjA3Mi4yOS0uMDk2IDEuMjQzLS4yNzMgMi44LS41NzcgMy44OS0uODY4IDUuMTQ1LTEuMzc4IDguODcyLTMuNDAyIDEzLjQ5OC01LjE3NCA5Ljk1Mi0zLjU3IDE4LjE5NC02LjU1IDI2LjIyNC03LjcxMyAzLjM1NC0uMjYzIDYuODg3IDIuMDcgOC42NDUgMy4wNTNsNi41NTYtMS4xMjVjMTUuMDg3IDQ2Ljc3NSA0Ni43MDQgODQuNTggODYuNzQgMTA4LjMwNGwtMi43MzIgNi41NTZjLjk4NSAyLjU0NiAyLjA3IDYgMS4zMzcgOC41MDQtMi45MiA3LjU3LTcuOTIgMTUuNTYtMTMuNjE0IDI0LjQ3LTIuNzU3IDQuMTE2LTUuNTggNy4zLTguMDY3IDEyLjAyLS41OTUgMS4xMjctMS4zNTQgMi44NTgtMS45MjggNC4wNS0zLjg2NiA4LjI3LTEuMDMgMTcuNzk3IDYuMzk1IDIxLjM3MiA3LjQ3MiAzLjU5NyAxNi43NDctLjE5NyAyMC43Ni04LjQ4NC4wMDYtLjAxMi4wMjYtLjAyLjAzMi0uMDMycy0uMDA0LS4wMjMgMC0uMDMyYy41NzItMS4xNzUgMS4zODItMi43MiAxLjg2NC0zLjgyNCAyLjEzLTQuODgyIDIuODQtOS4wNjUgNC4zNC0xMy43ODcgMy45OC05Ljk5NiA2LjE2Ni0yMC40ODUgMTEuNjQ0LTI3LjAyIDEuNS0xLjggMy45NDYtMi40NzggNi40OC0zLjE1N2wzLjQwNy02LjE3YzM0LjkwMiAxMy4zOTcgNzMuOTcgMTYuOTkyIDExMi45OTYgOC4xMyA4LjkwMy0yLjAyIDE3LjQ5OC00LjYzOCAyNS44MDctNy43NzdsMy4yMTQgNS43ODVjMi41NzcuODM4IDUuMzkgMS4yNyA3LjY4IDQuNjYgNC4xIDcuMDAyIDYuOTAyIDE1LjI4NiAxMC4zMTYgMjUuMjkyIDEuNSA0LjcyMiAyLjI0IDguOTA1IDQuMzcgMTMuNzg3LjQ4NiAxLjExMyAxLjI5MiAyLjY4IDEuODY0IDMuODU3IDQuMDA1IDguMzE0IDEzLjMgMTIuMTIgMjAuNzkzIDguNTE2IDcuNDI1LTMuNTc3IDEwLjI2My0xMy4xMDIgNi4zOTUtMjEuMzcybC0xLjk2LTQuMDVjLTIuNDg4LTQuNy01LjMxLTcuODcyLTguMDY3LTExLjk4Ny01LjY5NS04LjkwOC0xMC40MTctMTYuMzA4LTEzLjMzNy0yMy44NzgtMS4yMi0zLjkwNC4yMDYtNi4zMzMgMS4xNTctOC44Ny0uNTctLjY1My0xLjc4OC00LjM0LTIuNTA3LTYuMDc0IDQxLjYwNy0yNC41NjcgNzIuMjk1LTYzLjc4MyA4Ni43MDctMTA5LjA3NSAxLjk0Ni4zMDYgNS4zMy45MDQgNi40MjggMS4xMjUgMi4yNjItMS40OTIgNC4zNDItMy40MzggOC40Mi0zLjExNyA4LjAzIDEuMTYgMTYuMjcyIDQuMTQ0IDI2LjIyNCA3LjcxMyA0LjYyNiAxLjc3MiA4LjM1MiAzLjgzIDEzLjQ5OCA1LjIwNiAxLjA4OC4yOSAyLjY0NS41NjMgMy44OS44MzYuMS4wMjQuMTkuMDczLjI5LjA5Ni4wNjcuMDE1LjE2LjAxNy4yMjUuMDMyIDguOTIgMS45MiAxNy41OC0yLjk2IDE5LjQxLTEwLjk5cy0zLjg2LTE2LjE4LTEyLjcyNy0xOC4zMThjLTEuMy0uMjkzLTMuMTE4LS43OS00LjM3LTEuMDI4LTUuMjM0LS45OS05LjQ5My0uNzQ3LTE0LjQzLTEuMTU3LTEwLjUxNS0xLjEwMi0xOS4yMjUtMS45OTgtMjYuOTY0LTQuNDM1LTMuMTU1LTEuMjI0LTUuNC00Ljk4LTYuNDkyLTYuNTI0bC02LjA3NC0xLjc2OGMzLjE1LTIyLjc4NCAyLjMtNDYuNDk2LTMuMTUtNzAuMjItNS41LTIzLjk0Ni0xNS4yMi00NS44NDctMjguMTg1LTY1LjE0M2w1LjMzNS00Ljc5Yy4yNDQtMi43LjAzNC01LjUyOCAyLjgyOC04LjUxNiA1LjkxNS01LjU1NCAxMy4zNzMtMTAuMTYgMjIuMzY4LTE1LjcxNSA0LjI3LTIuNTEyIDguMjE2LTQuMTMgMTIuNTAyLTcuMjk1Ljk3LS43MTYgMi4yOTItMS44NSAzLjMtMi42NjcgNy4yMTUtNS43NTUgOC44NzYtMTUuNjgyIDMuNjk2LTIyLjE3NXMtMTUuMjE3LTcuMTA1LTIyLjQzMi0xLjM1Yy0xLjAyNy44MTMtMi40MiAxLjg3NC0zLjM0MiAyLjY2Ny00LjAzOCAzLjQ3NC02LjUzMiA2LjkwNS05LjkzIDEwLjUxLTcuNDE3IDcuNTM0LTEzLjU0OCAxMy44Mi0yMC4yOCAxOC4zNS0yLjkxNyAxLjY5OC03LjE5IDEuMS05LjEyNy45OTZsLTUuNzIgNC4wOGMtMzIuNjItMzQuMjA1LTc3LjAzMi01Ni4wNzQtMTI0Ljg1NS02MC4zMjJsLS4zNTQtNi43MTdjLTEuOTU4LTEuODczLTQuMzIzLTMuNDczLTQuOTE3LTcuNTItLjY1NC04LjA4Ny40MzgtMTYuNzg4IDEuNzAzLTI3LjI4NS42OTgtNC45MDQgMS44Ni04Ljk3OCAyLjA1Ny0xNC4zLjA0NS0xLjItLjAyNy0yLjk2Ni0uMDMyLTQuMjc0LS4wMDEtOS4yMy02LjczNC0xNi43MTItMTUuMDQtMTYuNzEyem0tMTguODMzIDExNi42NmwtNC40NjcgNzguODk4LS4zMi4xNmMtLjMgNy4wNTgtNi4xMSAxMi42OTQtMTMuMjQgMTIuNjk0LTIuOTIyIDAtNS42MTgtLjkzOC03LjgxLTIuNTRsLS4xMy4wNjQtNjQuNjkzLTQ1Ljg2YzE5Ljg4My0xOS41NSA0NS4zMTUtMzQgNzQuNjI0LTQwLjY1NCA1LjM1NC0xLjIxNiAxMC43MDUtMi4xMTggMTYuMDM3LTIuNzY0em0zNy42OTggMGMzNC4yMiA0LjIxIDY1Ljg2NCAxOS43MDMgOTAuMTE0IDQzLjQ1bC02NC4yNzUgNDUuNTctLjIyNS0uMDk2Yy01LjcwNSA0LjE2Ny0xMy43NDMgMy4xMzMtMTguMi0yLjQ0MmExMy4xNyAxMy4xNyAwIDAgMS0yLjg5Mi03LjY4MWwtLjA2NC0uMDMyek0yMjguMzU0IDQ1Ni4zNmw1OS4wNyA1Mi44MzQtLjA2NC4zMmM1LjMzMiA0LjYzNSA2LjExOCAxMi42NzggMS42NyAxOC4yNTRhMTMuMjYgMTMuMjYgMCAwIDEtNi44NzcgNC41MzFsLS4wNjQuMjU3LTc1LjcxNiAyMS44NTRjLTMuODU0LTM1LjIzOCA0LjQ1LTY5LjQ5MyAyMS45ODItOTguMDUyem0yNjUuNDkuMDMyYzguNzc3IDE0LjIyNSAxNS40MjMgMzAuMTE0IDE5LjM4IDQ3LjM0IDMuOTEgMTcuMDE4IDQuOSAzNC4wMDYgMy4yNzggNTAuNDI0bC03Ni4xMDItMjEuOTE4LS4wNjQtLjMyYTEzLjI3IDEzLjI3IDAgMCAxLTkuNDE2LTE1Ljc0NyAxMy4xNSAxMy4xNSAwIDAgMSA0LjIxLTcuMDM4bC0uMDMyLS4xNiA1OC43NDgtNTIuNTc3ek0zNDkuMTkgNTEzLjI3N2gyNC4ybDE1LjA0IDE4LjgtNS40IDIzLjQ2LTIxLjcyNSAxMC40NDUtMjEuNzktMTAuNDc3LTUuNC0yMy40NnptNzcuNTggNjQuMzRjMS4wMjgtLjA1MiAyLjA1Mi4wNCAzLjA1My4yMjVsLjEzLS4xNiA3OC4zMiAxMy4yNGMtMTEuNDYyIDMyLjIwMy0zMy4zOTUgNjAuMS02Mi43IDc4Ljc3bC0zMC40MDItNzMuNDM1LjA5Ni0uMTNhMTMuMjggMTMuMjggMCAwIDEgNi40MjgtMTcuMTk0YzEuNjQ1LS43OTIgMy4zNjQtMS4yMyA1LjA3OC0xLjMxOHptLTEzMS41NC4zMmM1Ljk3Ny4wODQgMTEuMzM4IDQuMjMyIDEyLjcyNyAxMC4zMTYuNjUgMi44NDguMzM0IDUuNjctLjc0IDguMTYzbC4yMjUuMjktMzAuMDggNzIuNjk1Yy0yOC4xMjQtMTguMDQ3LTUwLjUyNS00NS4wNy02Mi41MDgtNzguMjIzbDc3LjY0NS0xMy4xNzYuMTMuMTZjLjg2OC0uMTYgMS43NS0uMjM3IDIuNjAzLS4yMjV6bTY1LjU5MyAzMS44NDhjMi4wODItLjA3NyA0LjE5NS4zNSA2LjIwMyAxLjMxOCAyLjYzMiAxLjI2OCA0LjY2NiAzLjI2MyA1Ljk0NSA1LjY1NmguMjlsMzguMjc2IDY5LjE2YTE1OC42NCAxNTguNjQgMCAwIDEtMTUuMjk4IDQuMjc0Yy0yOS4yNzMgNi42NDYtNTguNDUzIDQuNjMzLTg0Ljg3Ni00LjM3bDM4LjE4LTY5LjAzMmguMDY0YzIuMjktNC4yODMgNi42MzYtNi44MzggMTEuMjE2LTcuMDA2eiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9Ii4yNTciLz48L3N2Zz4="/>
+        </g>
+        <g>
+            <rect x="58.5" y="88" width="60" height="30" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 58px; height: 1px; padding-top: 103px; margin-left: 61px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Cluster Kubernetes
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="61" y="107" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px">
+                        Cluster Ku...
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 218.5 482.5 L 184.87 482.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 179.62 482.5 L 186.62 479 L 184.87 482.5 L 186.62 486 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 525.25 437 L 557 437 L 557 565.2 L 509.12 565.24" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 503.87 565.24 L 510.87 561.73 L 509.12 565.24 L 510.87 568.73 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 623.25 437 L 595 437 L 595 562.2 L 639.38 562.23" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" stroke-dasharray="8" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); animation: 500ms linear 0s infinite normal none running ge-flow-animation-AGK6dCpRi_-RddmgXnXg; stroke-dashoffset: 16;"/>
+            <path d="M 644.63 562.24 L 637.63 565.73 L 639.38 562.23 L 637.63 558.73 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>

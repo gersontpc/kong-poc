@@ -1,0 +1,10 @@
+KIC + Kong Gateway Enterprise
+
+helm repo add kong https://charts.konghq.com
+helm repo update
+
+helm upgrade -i kong kong/kong -n kong --create-namespace \
+  --set image.repository=kong/kong-gateway \
+  --set env.KONG_LICENSE_DATA="$KONG_LICENSE_DATA" \
+  --set ingressController.enabled=true \
+  --set gateway.enabled=true
